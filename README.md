@@ -169,13 +169,19 @@ I enjoy designing scalable applications, developing RESTful APIs, and exploring 
 
 ---
 
+
+---
+
 ## 📈 Contribution Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=adil7616&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution Graph"/>
+[![Adil's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=adil7616&theme=tokyo-night&hide_border=true&area=true)](https://github.com/adil7616)
 
 </div>
+
+---
+
 
 ---
 
