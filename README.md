@@ -159,31 +159,27 @@ I enjoy designing scalable applications, developing RESTful APIs, and exploring 
 
 ---
 
+
 ## 🏆 GitHub Achievements
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=adil7616&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies"/>
+[![GitHub Trophies](https://gitshine.com/trophy?username=adil7616&theme=tokyonight&no-frame=true&row=1&column=6)](https://github.com/adil7616)
 
 </div>
 
----
 
-
----
 
 ## 📈 Contribution Activity
 
 <div align="center">
 
-[![Adil's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=adil7616&theme=tokyo-night&hide_border=true&area=true)](https://github.com/adil7616)
+[![Adil's Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=adil7616&theme=tokyo-night&hide_border=true&area=true)](https://github.com/adil7616)
 
 </div>
 
----
 
 
----
 
 ## 🎯 Current Focus
 
