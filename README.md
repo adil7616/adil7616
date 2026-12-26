@@ -6,6 +6,8 @@
 
 </div>
 
+<img src="https://komarev.com/ghpvc/?username=adil7616&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+
 - 💻 Experienced in building REST APIs and scalable backend applications using Java and Spring Boot.
 - 🤖 Exploring Generative AI, LLMs, RAG systems, and Agentic AI.
 - 🚀 Passionate about building innovative real-world software solutions.
